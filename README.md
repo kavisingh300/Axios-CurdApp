@@ -1,16 +1,108 @@
-# React + Vite
+# 🚀 Axios CRUD App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive CRUD (Create, Read, Update, Delete) application built with **React.js**, **Vite**, **Axios**, **Tailwind CSS**, and **MockAPI**. The application demonstrates RESTful API integration by allowing users to manage records through a clean and intuitive user interface.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- ➕ Create new records
+- 📖 Read and display data from MockAPI
+- ✏️ Update existing records
+- 🗑️ Delete records
+- 🔄 Real-time API communication using Axios
+- 📱 Fully responsive design with Tailwind CSS
+- ⚡ Fast development powered by Vite
+- 🎯 Clean and user-friendly interface
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- Axios
+- Tailwind CSS
+- MockAPI
+- JavaScript (ES6+)
 
-## Expanding the Oxlint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```
+src/
+├── components/
+├── pages/
+├── services/
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/your-username/axios-crud-app.git
+```
+
+### Navigate to the project
+
+```bash
+cd axios-crud-app
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```
+http://localhost:5173
+```
+
+## 📷 Screenshots
+
+Add screenshots of your application here.
+
+| Home Page | Add User | Edit User |
+|-----------|----------|-----------|
+| ![Home](screenshots/home.png) | ![Add](screenshots/add.png) | ![Edit](screenshots/edit.png) |
+
+> Remove or replace these placeholders with your actual screenshots.
+
+## 🌐 API
+
+This project uses **MockAPI** to simulate a RESTful backend and **Axios** to perform API requests.
+
+Supported operations:
+- Create
+- Read
+- Update
+- Delete
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork this repository, improve the project, and submit a pull request.
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## 👨‍💻 Author
+
+**Kavi Kumar Singh**
+
+- GitHub: https://github.com/kavisingh300
+- LinkedIn: www.linkedin.com/in/kavi-singh-a9537a26a
