@@ -12,8 +12,8 @@ function App() {
         {/* <FetchLearn /> */}
         {/* <AxiosLearn/> */}
         {/* <AxiosDeep/> */}
-        <LearningAxios/>
-        {/* <CurdApp/> */}
+        {/* <LearningAxios/> */}
+        <CurdApp/>
       </div>
     </>
   );
